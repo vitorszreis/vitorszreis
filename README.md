@@ -24,6 +24,20 @@
 
 ---
 
+## 📌 Open-source spotlight
+
+<p align="center">
+  <a href="https://github.com/vitorszreis/predictive-maintenance-ml-vs-llm">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vitorszreis&repo=predictive-maintenance-ml-vs-llm&theme=tokyonight&hide_border=true&description_lines_count=2" alt="predictive-maintenance-ml-vs-llm"/>
+  </a>
+</p>
+
+**Predictive Maintenance: Classical ML vs. LLMs.** Can an LLM used only through prompting predict machine failures as well as a tuned classifier? I test this on the AI4I 2020 dataset, comparing SVM and MLP (with Random Forest and XGBoost as baselines) against DeepSeek in zero-shot and few-shot setups. I measure quality and also **cost and time per prediction**.
+
+`Python` `scikit-learn` `XGBoost` `SMOTE` `LLM APIs` `uv`
+
+---
+
 ## 🚀 Featured work
 
 <table>
@@ -86,8 +100,8 @@ Apps and automated flows that replaced manual work: quality data capture, **lab 
 ---
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=vitorszreis&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorszreis&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
 
 <p align="center">
